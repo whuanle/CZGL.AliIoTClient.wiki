@@ -1,5 +1,7 @@
 Welcome to the CZGL.AliIoTClient wiki!
 
+需要使用 CZGL.AliIoTClient ，在 Nuget 中搜索 CZGL.AliIoTClient 即可。  
+
 CZGL.AliIoTClient 是一个以 .NET Core 编写的阿里云物联网 SDK，里面做了很多兼容性测试，能够应用于 X86/ARM 的 CPU，兼容 32/64 位系统。  
 
 你可以在 Nuget 中搜索 CZGL.AliIoTClient，安装最新版本即可。
